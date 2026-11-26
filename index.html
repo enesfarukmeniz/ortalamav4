@@ -15,6 +15,9 @@
     <meta charset="UTF-8">
     <title>Ortalama Hesaplama Şeysi v4.0</title>
     <meta name="author" content="Enes Faruk Meniz <enesfarukmeniz@gmail.com>">
+    <meta name="description" content="İTÜ Öğrencileri için not ortalaması hesaplama ^_^">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="keywords" content="ortalama hesap hesaplama not gpa itü istanbul teknik üniversitesi">
     <link rel="stylesheet" href="node_modules/bulma/css/bulma.css">
     <script src="node_modules/angular/angular.min.js"></script>
     <script src="app.js"></script>
@@ -41,7 +44,7 @@
                         <div class="field">
                             <p class="control is-expanded">
                                 <input ng-model="lessonForm.oldCredit" class="input" type="number" placeholder="Alınan Kredi" step=".5"
-                                       ng-init="lessonForm.oldCredit = 0">
+                                       ng-init="lessonForm.oldCredit = 0" ng-change="result()">
                             </p>
                         </div>
                         <div class="field-label is-normal">
@@ -49,7 +52,8 @@
                         </div>
                         <div class="field">
                             <p class="control is-expanded">
-                                <input ng-model="lessonForm.oldGPA" class="input" type="number" placeholder="Ortalama" step=".01" ng-init="lessonForm.oldGPA = 0">
+                                <input ng-model="lessonForm.oldGPA" class="input" type="number" placeholder="Ortalama" step=".01"
+                                       ng-init="lessonForm.oldGPA = 0" ng-change="result()">
                             </p>
                         </div>
                     </div>
